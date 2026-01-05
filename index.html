@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekend Mobile Detailing</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #222;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+      background: #fff;
+    }
+    h2 {
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 6px;
+      background: #fafafa;
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    .price {
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+    button {
+      background: #111;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    button:hover {
+      background: #333;
+    }
+    form label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+    form input, form textarea, form select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #111;
+      color: #fff;
+      margin-top: 20px;
+    }
+    .note {
+      font-size: 0.9em;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Weekend Mobile Car Detailing</h1>
+    <p>Clean. Simple. Reliable.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#booking">Booking</a>
+    <a href="#survey">Survey</a>
+  </nav>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hi! I’m a local student running a weekend mobile car detailing service. I focus on quality work, fair pricing, and making your car look and feel clean again.
+      </p>
+      <p class="note">Available on weekends by appointment only.</p>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <div class="services">
+        <div class="card">
+          <h3>Basic Wash</h3>
+          <p>• Exterior hand wash<br>• Wheels cleaned<br>• Hand dry</p>
+          <p class="price">$25</p>
+        </div>
+        <div class="card">
+          <h3>Full Detail</h3>
+          <p>• Exterior wash & dry<br>• Interior vacuum<br>• Wipe down surfaces<br>• Windows cleaned<br>• Tire shine</p>
+          <p class="price">$70</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking">
+      <h2>Booking</h2>
+      <p>To book a detail, please send a message with your name, car type, and preferred day.</p>
+      <button onclick="alert('You can connect this button to text, email, or a booking form later.')">Book Now</button>
+    </section>
+
+    <section id="survey">
+      <h2>Optional Car Care Survey</h2>
+      <p class="note">This survey is optional and helps me understand what car owners actually use and buy.</p>
+
+      <form onsubmit="event.preventDefault(); alert('Thank you for your feedback!');">
+        <label>What type of car do you own?</label>
+        <select>
+          <option>Sedan</option>
+          <option>SUV</option>
+          <option>Truck</option>
+          <option>Other</option>
+        </select>
+
+        <label>How often do you clean your car?</label>
+        <select>
+          <option>Weekly</option>
+          <option>Monthly</option>
+          <option>Every few months</option>
+          <option>Rarely</option>
+        </select>
+
+        <label>What car products do you buy most often?</label>
+        <textarea placeholder="Examples: interior cleaner, air fresheners, tire shine..."></textarea>
+
+        <label>Would you buy car care products recommended by a detailer?</label>
+        <select>
+          <option>Yes</option>
+          <option>Maybe</option>
+          <option>No</option>
+        </select>
+
+        <button type="submit" style="margin-top:15px;">Submit Survey</button>
+      </form>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Weekend Mobile Detailing</p>
+  </footer>
+
+</body>
+</html>
